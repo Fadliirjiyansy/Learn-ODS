@@ -1,0 +1,23 @@
+{
+  "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+  "plugin.name": "pgoutput",
+  "database.hostname": "sibs-db",
+  "database.port": "5432",
+  "database.user": "sibs",
+  "database.password": "sibs123",
+  "database.dbname": "sibs",
+  "topic.prefix": "sibs",
+  "table.include.list": "public.accounts",
+  "slot.name": "sibs_debezium",
+  "publication.autocreate.mode": "filtered",
+  "snapshot.mode": "initial",
+  "decimal.handling.mode": "string",
+  "time.precision.mode": "connect",
+  "tombstones.on.delete": "false",
+  "topic.creation.default.partitions": "3",
+  "topic.creation.default.replication.factor": "1",
+  "key.converter": "org.apache.kafka.connect.json.JsonConverter",
+  "key.converter.schemas.enable": "false",
+  "value.converter": "org.apache.kafka.connect.json.JsonConverter",
+  "value.converter.schemas.enable": "false"
+}

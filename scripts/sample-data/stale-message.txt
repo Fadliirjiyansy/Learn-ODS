@@ -1,0 +1,1 @@
+{"account_no":"1001"}|{"before":null,"after":{"account_no":"1001","cif_no":"C0001","product_code":"SAV","balance":"1.00","currency":"IDR","status":"ACTIVE","last_txn_ts":1795849200000},"source":{"lsn":1},"op":"u"}

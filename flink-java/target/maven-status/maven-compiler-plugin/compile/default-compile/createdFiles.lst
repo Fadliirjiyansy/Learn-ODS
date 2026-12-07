@@ -1,0 +1,8 @@
+com/bank/ods/step2_sql_in_java/SqlInJava.class
+com/bank/ods/step4_cdc_datastream/DebeziumJsonParser.class
+com/bank/ods/step4_cdc_datastream/AccountChange.class
+com/bank/ods/step1_hello/HelloStream.class
+com/bank/ods/step4_cdc_datastream/TombstoneSafeStringSchema.class
+com/bank/ods/step4_cdc_datastream/CdcToOdsDataStreamJob.class
+com/bank/ods/step3_cdc_sql/CdcToOdsSqlJob.class
+com/bank/ods/common/JobConfig.class
